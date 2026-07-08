@@ -1,0 +1,22 @@
+{
+  "name": "baranskyi",
+  "description": "Skills by Slava Baranskyi",
+  "version": "1.0.0",
+  "owner": {
+    "name": "Slava Baranskyi"
+  },
+  "plugins": [
+    {
+      "name": "interrogation-partner",
+      "source": "./",
+      "description": "An adversarial truth-extraction skill that interrogates you — with your consent — past your own self-deception to what is actually true.",
+      "category": "productivity",
+      "keywords": [
+        "interrogation",
+        "self-honesty",
+        "decision-making",
+        "socratic"
+      ]
+    }
+  ]
+}
