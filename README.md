@@ -153,7 +153,7 @@ The doctrine catalog draws on: the KUBARK Counterintelligence Interrogation manu
 
 ## Author
 
-**Slava Baranskyi** — [substack.com/@baranskyi](https://substack.com/@baranskyi)
+**Slava Baranskyi, FCIM** — [linkedin.com/in/baranskiy](https://www.linkedin.com/in/baranskiy/)
 
 Interrogation Partner is the adversarial sibling of the *thinking-partner* pattern (a Socratic facilitator that never hands over answers). Same rule, inverted posture: the facilitator assumes good faith; the interrogator assumes a cover story.
 
