@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="assets/banner.jpg" alt="Interrogation Partner — questions, not answers" width="100%">
 </p>
@@ -127,7 +129,7 @@ Just ask to be interrogated:
 - *«Допроси меня. Я себе вру про то, почему не запускаю проект уже полгода.»*
 - *«Расколи меня.»*
 
-It matches your language (English and Russian are first-class), opens with a stop-word, and starts wide before it starts pressing.
+It matches your language (English and Russian are first-class, with Russian using *ты*), opens with a stop-word, and starts wide before it starts pressing.
 
 ## Evals
 
